@@ -1,0 +1,35 @@
+/* assets/css/sidebar.css */
+:root {
+    --ocean-blue: #0e57a0;
+}
+
+.wrapper { display: flex; }
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: var(--ocean-blue);
+    color: white;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar h2 { text-align: center; margin-bottom: 30px; font-size: 20px; }
+
+.sidebar a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.main-content {
+    margin-left: 250px; /* Jarak agar tidak tertutup sidebar */
+    width: 100%;
+    padding: 20px;
+}
+
+.logout-btn { background: #cb0902 !important; margin-top: 50px; }
+

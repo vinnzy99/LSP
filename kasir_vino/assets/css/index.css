@@ -1,0 +1,68 @@
+/* assets/css/style.css */
+:root {
+    --ocean-blue: #0077b6;
+    --deep-blue: #023e8a;
+    --cloudy-sky: #caf0f8;
+    --white: #ffffff;
+}
+
+/* 1. RESET CSS - PENTING agar tidak ada sela putih di pinggir */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--cloudy-sky);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Agar footer tetap di bawah meski konten dikit */
+}
+
+/* 2. Navbar Style */
+.navbar {
+    background-color: var(--ocean-blue);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar-menu a:hover {
+    color: var(--cloudy-sky);
+}
+
+/* 3. Footer Style */
+.footer {
+    background-color: var(--ocean-blue);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto; /* Memaksa footer ke paling bawah */
+    width: 100%;
+}
+
+/* Container tambahan untuk isi konten di index.php */
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
